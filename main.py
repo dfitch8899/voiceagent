@@ -129,7 +129,7 @@ async def connect_openai_realtime():
                     "If caller requests human agent, offer to transfer immediately. "
                     "Be respectful of 'no thank you' responses and offer to remove from call list."
                 ),
-                "voice": "alloy",  # Changed to a more stable voice option
+                "voice": "fable",  # Voice options are alloy, echo, fable, onyx, nova, shimmer
                 "input_audio_format": "pcm16",
                 "output_audio_format": "pcm16",
                 "input_audio_transcription": {
